@@ -1,4 +1,4 @@
-import "./head.css";
+import "../styles/head.css";
 
 
 function Header() {
